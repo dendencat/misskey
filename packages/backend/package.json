@@ -144,7 +144,7 @@
 		"vary": "1.1.2",
 		"web-push": "3.5.0",
 		"websocket": "1.0.34",
-		"ws": "8.13.0",
+		"ws": "8.23.0",
 		"xev": "3.0.2"
 	},
 	"devDependencies": {
