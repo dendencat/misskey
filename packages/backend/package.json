@@ -106,7 +106,7 @@
 		"parse5": "7.1.2",
 		"pg": "8.10.0",
 		"private-ip": "3.0.0",
-		"probe-image-size": "7.2.3",
+		"probe-image-size": "7.5.0",
 		"promise-limit": "2.7.0",
 		"pug": "3.0.2",
 		"punycode": "2.3.0",
