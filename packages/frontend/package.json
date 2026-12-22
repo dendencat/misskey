@@ -54,7 +54,7 @@
 		"rndstr": "1.0.0",
 		"rollup": "3.20.6",
 		"s-age": "1.1.2",
-		"sanitize-html": "2.10.0",
+		"sanitize-html": "2.18.2",
 		"sass": "1.62.0",
 		"seedrandom": "3.0.5",
 		"strict-event-emitter-types": "2.0.0",
